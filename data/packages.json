@@ -1,0 +1,11 @@
+[
+  {
+    "type": "unitypackage",
+    "title": "トーク先生-メッセージアプリ風-",
+    "description": "メッセージアプリのように吹き出し内にセリフを書き込むことができる。\nそのプロト版。",
+    "image": "./assets/img/TalkTeacherSS.png",
+    "file": "./files/TalkTeacher.unitypackage",
+    "size": "23KB",
+    "updated": "2026-02-28"
+  }
+]
